@@ -1259,6 +1259,16 @@ summary::after {
 details[open] summary::after {
   transform: rotate(45deg);
 }
+.faq-points {
+  margin: 0 0 12px;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+  color: var(--ink-2);
+}
+details p + p {
+  margin-top: -6px;
+}
 details p {
   padding: 0 0 18px;
   color: var(--ink-2);
