@@ -2,387 +2,837 @@
 <html lang="th">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f7f5ef" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Keep Hub — แอปจดโน้ต เก็บลิงก์ รูป สลิป ไฟล์ และรหัสผ่าน ไว้ที่เดียว</title>
     <meta
       name="description"
-      content="Keep Hub แอปเก็บโน้ต ลิงก์ รูป ไฟล์ งาน และรหัสผ่านไว้เป็นระบบ ทำงานออฟไลน์ และซิงก์ผ่าน Google Drive ของคุณ"
+      content="แอปจดโน้ตที่เก็บได้ทุกอย่าง: ลิงก์จาก LINE/TikTok รูปสลิป เอกสาร งาน และรหัสผ่าน ค้นคำไทยเจอแม้อยู่ในรูป ใช้ออฟไลน์ได้ เก็บใน Google Drive ของคุณ เริ่มใช้ฟรี"
     />
-    <meta property="og:title" content="Keep Hub — เก็บทุกอย่าง ให้หาเจอ" />
-    <meta
-      property="og:description"
-      content="พื้นที่เดียวสำหรับโน้ต ลิงก์ รูป ไฟล์ งาน และรหัสผ่าน เป็นส่วนตัว ทำงานออฟไลน์ และซิงก์ผ่าน Google Drive"
-    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://leonlek.github.io/keep-hub/" />
+    <link rel="alternate" hreflang="th" href="https://leonlek.github.io/keep-hub/" />
+    <link rel="alternate" hreflang="en" href="https://leonlek.github.io/keep-hub/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://leonlek.github.io/keep-hub/en/" />
+    <meta property="og:site_name" content="Keep Hub" />
+    <meta property="og:locale" content="th_TH" />
+    <meta property="og:locale:alternate" content="en_US" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://leonlek.github.io/keep-hub/" />
+    <meta property="og:title" content="Keep Hub — เก็บทุกอย่างไว้ที่เดียว หาเจอทุกครั้ง" />
     <meta
-      property="og:image"
-      content="https://leonlek.github.io/keep-hub/assets/social-preview.png"
+      property="og:description"
+      content="โน้ต ลิงก์ รูป สลิป ไฟล์ งาน และรหัสผ่าน ในแอปเดียว ค้นคำไทยเจอแม้อยู่ในรูป ข้อมูลอยู่ใน Google Drive ของคุณ"
     />
+    <meta property="og:image" content="https://leonlek.github.io/keep-hub/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Keep Hub — เก็บทุกอย่างไว้ที่เดียว" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="canonical" href="https://leonlek.github.io/keep-hub/" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preload" href="styles.css" as="style" />
+    <link rel="apple-touch-icon" href="assets/icon-512.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
-    <title>Keep Hub — เก็บทุกอย่าง ให้หาเจอ</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://leonlek.github.io/keep-hub/#website",
+            "url": "https://leonlek.github.io/keep-hub/",
+            "name": "Keep Hub",
+            "inLanguage": ["th", "en"]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Keep Hub",
+            "url": "https://leonlek.github.io/keep-hub/",
+            "image": "https://leonlek.github.io/keep-hub/assets/icon-512.png",
+            "inLanguage": "th",
+            "applicationCategory": "ProductivityApplication",
+            "operatingSystem": "iOS, Android, macOS, Web",
+            "description": "แอปจดโน้ตที่เก็บลิงก์ รูป สลิป ไฟล์ งาน และรหัสผ่านไว้ที่เดียว ค้นคำไทยเจอแม้อยู่ในรูป ใช้ออฟไลน์ได้ ซิงก์ผ่าน Google Drive ของผู้ใช้",
+            "offers": [
+              { "@type": "Offer", "name": "ฟรี", "price": "0", "priceCurrency": "THB" },
+              { "@type": "Offer", "name": "Pro รายเดือน", "price": "59", "priceCurrency": "THB" },
+              { "@type": "Offer", "name": "Pro รายปี", "price": "490", "priceCurrency": "THB" },
+              { "@type": "Offer", "name": "ตลอดชีพ", "price": "1490", "priceCurrency": "THB" }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
 
-    <header class="site-header" data-header>
-      <div class="nav-shell">
+    <header class="header" data-header>
+      <div class="container header-row">
         <a class="brand" href="#top" aria-label="Keep Hub หน้าแรก">
-          <img src="assets/favicon.svg" width="36" height="36" alt="" />
+          <img src="assets/favicon.svg" width="32" height="32" alt="" />
           <span>Keep Hub</span>
         </a>
-
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
-          <span class="sr-only">เปิดเมนู</span>
-          <span></span><span></span>
-        </button>
-
-        <nav class="site-nav" id="site-nav" aria-label="เมนูหลัก">
-          <a href="#features">ฟีเจอร์</a>
+        <nav class="nav" id="nav" aria-label="เมนูหลัก">
+          <a href="#problems">ปัญหาที่แก้</a>
+          <a href="#screens">หน้าจอ</a>
+          <a href="#who">เหมาะกับใคร</a>
           <a href="#privacy">ความเป็นส่วนตัว</a>
-          <a href="#workflow">วิธีใช้</a>
-          <a class="nav-cta" href="https://keep-hub.pages.dev">เปิดเว็บแอป <span>↗</span></a>
+          <a href="#pricing">ราคา</a>
+          <a href="#faq">คำถาม</a>
+          <a class="btn btn-primary btn-sm" href="https://keep-hub.pages.dev">เริ่มใช้ฟรี</a>
         </nav>
+        <div class="header-end">
+          <a class="lang" href="en/" hreflang="en" lang="en" data-lang="en">EN</a>
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+            <span class="sr-only">เมนู</span><i></i><i></i>
+          </button>
+        </div>
       </div>
     </header>
 
     <main id="main">
+      <!-- ───────── Hero: the pain, then the promise ───────── -->
       <section class="hero" id="top">
-        <div class="hero-glow" aria-hidden="true"></div>
-        <div class="hero-copy">
-          <div class="eyebrow reveal">
-            <span class="pulse-dot"></span> จดตอนนี้ จัดทีหลัง หาเจอเสมอ
-          </div>
-          <h1 class="reveal delay-1">ทุกอย่างที่อยากเก็บ<br /><span>อยู่ถูกที่สักที</span></h1>
-          <p class="hero-lead reveal delay-2">
-            โน้ต ลิงก์ รูป ไฟล์ งาน และรหัสผ่าน—รวมไว้ในพื้นที่เดียวที่เป็นของคุณ ทำงานออฟไลน์
-            และซิงก์ตรงผ่าน Google Drive
-          </p>
-          <div class="hero-actions reveal delay-3">
-            <a class="button button-primary" href="https://keep-hub.pages.dev">
-              ลองใช้บนเว็บ
-              <span class="button-icon" aria-hidden="true">↗</span>
-            </a>
-            <a class="button button-secondary" href="#features"
-              >ดูว่าทำอะไรได้บ้าง <span>↓</span></a
-            >
-          </div>
-          <div class="trust-row reveal delay-3" aria-label="แพลตฟอร์มที่รองรับ">
-            <span><i class="mini-icon">●</i> iOS</span>
-            <span><i class="mini-icon">◆</i> Android</span>
-            <span><i class="mini-icon">■</i> Web</span>
-            <span><i class="mini-icon">✦</i> Chrome</span>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal delay-2" aria-label="ตัวอย่างหน้าจอ Keep Hub">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-
-          <div class="app-window">
-            <div class="window-topbar">
-              <div class="traffic"><span></span><span></span><span></span></div>
-              <div class="window-title">Keep Hub</div>
-              <div class="sync-pill"><span></span> ซิงก์แล้ว</div>
-            </div>
-            <div class="app-layout">
-              <aside class="mock-sidebar">
-                <div class="mock-logo">
-                  <img src="assets/favicon.svg" width="30" height="30" alt="" />
-                  <b>Keep Hub</b>
-                </div>
-                <div class="mock-search">⌕&nbsp;&nbsp;ค้นหาทุกอย่าง</div>
-                <div class="mock-nav active"><span>⌂</span> Inbox <b>12</b></div>
-                <div class="mock-nav"><span>★</span> รายการโปรด</div>
-                <div class="mock-nav"><span>◷</span> เปิดล่าสุด</div>
-                <p class="mock-label">สมุดของฉัน</p>
-                <div class="mock-nav"><span class="nav-color blue"></span> งาน</div>
-                <div class="mock-nav"><span class="nav-color orange"></span> ส่วนตัว</div>
-                <div class="mock-nav"><span class="nav-color green"></span> ไอเดีย</div>
-              </aside>
-
-              <div class="mock-content">
-                <div class="content-head">
-                  <div>
-                    <span class="tiny-label">พื้นที่ของฉัน</span>
-                    <h2>Inbox</h2>
-                  </div>
-                  <button tabindex="-1">＋ โน้ตใหม่</button>
-                </div>
-                <div class="note-grid">
-                  <article class="note-card note-yellow">
-                    <div class="note-type">✦ ไอเดีย</div>
-                    <h3>หน้าแรกที่อยากทำ</h3>
-                    <p>เรียบง่าย แต่จำได้ทันที<br />เล่าเรื่องให้จบในหน้าเดียว</p>
-                    <div class="tag-row"><span>#design</span><span>#website</span></div>
-                  </article>
-                  <article class="note-card note-image">
-                    <div class="fake-photo"><span>CHIANG MAI</span></div>
-                    <h3>ทริปปลายปี</h3>
-                    <p>คาเฟ่ · ที่พัก · แผนเดินทาง</p>
-                  </article>
-                  <article class="note-card note-white">
-                    <div class="note-type">✓ เช็กลิสต์</div>
-                    <h3>ก่อนปล่อยเวอร์ชันใหม่</h3>
-                    <label><i class="checked">✓</i> ทดสอบบนมือถือ</label>
-                    <label><i></i> เขียน release notes</label>
-                    <label><i></i> เตรียมภาพหน้าจอ</label>
-                  </article>
-                  <article class="note-card note-blue">
-                    <div class="note-type">↗ ลิงก์</div>
-                    <h3>อ่านทีหลัง</h3>
-                    <p>Designing for calm technology</p>
-                    <div class="link-foot">medium.com <span>→</span></div>
-                  </article>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="floating-card float-capture">
-            <span class="float-icon">⌁</span>
-            <div><small>บันทึกจากทุกที่</small><b>ส่งเข้า Inbox แล้ว</b></div>
-            <span class="check">✓</span>
-          </div>
-          <div class="floating-card float-drive">
-            <span class="drive-mark"><i></i><i></i><i></i></span>
-            <div><small>พื้นที่ของคุณ</small><b>Google Drive</b></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="ticker" aria-label="ประเภทข้อมูลที่ Keep Hub รองรับ">
-        <div class="ticker-track">
-          <span>โน้ต</span><i>✦</i><span>ลิงก์</span><i>✦</i><span>รูปภาพ</span><i>✦</i
-          ><span>ไฟล์</span><i>✦</i><span>To-do</span><i>✦</i><span>รหัสผ่าน</span><i>✦</i>
-          <span aria-hidden="true">โน้ต</span><i aria-hidden="true">✦</i
-          ><span aria-hidden="true">ลิงก์</span><i aria-hidden="true">✦</i
-          ><span aria-hidden="true">รูปภาพ</span><i aria-hidden="true">✦</i
-          ><span aria-hidden="true">ไฟล์</span><i aria-hidden="true">✦</i
-          ><span aria-hidden="true">To-do</span><i aria-hidden="true">✦</i
-          ><span aria-hidden="true">รหัสผ่าน</span><i aria-hidden="true">✦</i>
-        </div>
-      </section>
-
-      <section class="section feature-section" id="features">
-        <div class="section-heading reveal">
-          <p class="kicker">เก็บได้มากกว่าความคิด</p>
-          <h2>จาก “เดี๋ยวค่อยดู”<br />เป็น “หาเจอแล้ว”</h2>
-          <p>รับของเข้ามาเร็ว จัดเป็นระบบเท่าที่ต้องการ และดึงกลับมาใช้ได้ทันที</p>
-        </div>
-
-        <div class="bento-grid">
-          <article class="bento bento-capture reveal">
-            <div class="bento-copy">
-              <span class="number">01</span>
-              <h3>จับทุกอย่าง<br />ก่อนมันหายไป</h3>
-              <p>
-                แชร์จาก Safari, LINE, TikTok หรือ Chrome เข้า Inbox ได้ทันที ทั้งข้อความ ลิงก์ รูป
-                วิดีโอ และไฟล์
-              </p>
-            </div>
-            <div class="capture-demo" aria-hidden="true">
-              <div class="share-sheet">
-                <div class="share-source">
-                  <span class="source-thumb"></span>
-                  <div><b>How to build a second brain</b><small>บทความ · 8 นาที</small></div>
-                </div>
-                <div class="share-line"></div>
-                <div class="share-destination">
-                  <img src="assets/favicon.svg" alt="" /><span>เก็บใน Keep Hub</span><b>ส่ง</b>
-                </div>
-              </div>
-              <div class="capture-arrow">↓</div>
-              <div class="inbox-chip">
-                <span>⌂</span>
-                <div><small>Inbox</small><b>How to build a second brain</b></div>
-                <i>ใหม่</i>
-              </div>
-            </div>
-          </article>
-
-          <article class="bento bento-organize reveal delay-1">
-            <div class="bento-copy">
-              <span class="number">02</span>
-              <h3>ลึกแค่ไหน<br />ก็ยังไม่หลง</h3>
-              <p>
-                สมุด → โปรเจกต์ → โฟลเดอร์ซ้อนได้ พร้อม tag ที่จัดเป็นชั้น เมื่อโครงสร้างโตขึ้น
-                ทุกอย่างยังอยู่ที่เดิม
-              </p>
-            </div>
-            <div class="tree-demo" aria-hidden="true">
-              <div class="tree-row root">
-                <span>▾</span><i class="folder blue"></i><b>Studio</b>
-              </div>
-              <div class="tree-row level-1">
-                <span>▾</span><i class="folder orange"></i><b>Keep Hub</b>
-              </div>
-              <div class="tree-row level-2 active">
-                <span>▾</span><i class="folder green"></i><b>Launch</b><em>18</em>
-              </div>
-              <div class="tree-row level-3"><span>•</span><i></i>Landing page</div>
-              <div class="tree-row level-3"><span>•</span><i></i>Store screenshots</div>
-              <div class="tree-row level-2">
-                <span>›</span><i class="folder pink"></i><b>Feedback</b><em>7</em>
-              </div>
-              <div class="tag-cloud">
-                <span>#product</span><span>#design</span><span>#launch</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="bento bento-search reveal">
-            <div class="search-art" aria-hidden="true">
-              <div class="search-bar"><span>⌕</span><b>สัญญาเช่าคอนโด</b><kbd>⌘ K</kbd></div>
-              <div class="search-result">
-                <div class="result-icon">PDF</div>
-                <div>
-                  <small>ไฟล์ · ส่วนตัว / เอกสาร</small><b>สัญญาเช่าคอนโด 2026.pdf</b>
-                  <p>...ระยะเวลาเช่า 12 เดือน เริ่มวันที่...</p>
-                </div>
-                <span>พบในภาพ</span>
-              </div>
-            </div>
-            <div class="bento-copy">
-              <span class="number">03</span>
-              <h3>ค้นเจอ แม้ข้อความจะอยู่ในรูป</h3>
-              <p>ค้นภาษาไทยได้เร็วทั้งหัวข้อ เนื้อหา ลิงก์ และข้อความจาก OCR ในรูปภาพ</p>
-            </div>
-          </article>
-
-          <article class="bento bento-project reveal delay-1">
-            <div class="bento-copy">
-              <span class="number">04</span>
-              <h3>โน้ตที่ลงมือทำต่อได้</h3>
-              <p>
-                เปลี่ยนข้อมูลเป็น To-do, Reminder, Bug tracker และ Changelog โดยไม่ต้องย้ายไปอีกแอป
-              </p>
-            </div>
-            <div class="project-demo" aria-hidden="true">
-              <div class="project-tabs">
-                <b>Notes</b><b class="selected">Bugs <i>4</i></b
-                ><b>Changelog</b>
-              </div>
-              <div class="bug-row">
-                <span class="severity critical">Critical</span><b>Sync ค้างเมื่อกลับมาออนไลน์</b
-                ><i class="status doing">กำลังทำ</i>
-              </div>
-              <div class="bug-row">
-                <span class="severity medium">Medium</span><b>รูปปกโหลดช้า</b
-                ><i class="status open">เปิด</i>
-              </div>
-              <div class="bug-row">
-                <span class="severity low">Low</span><b>ระยะห่างบน iPad</b
-                ><i class="status done">เสร็จ</i>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="privacy-section" id="privacy">
-        <div class="privacy-card reveal">
-          <div class="privacy-visual" aria-hidden="true">
-            <div class="vault-ring ring-a"></div>
-            <div class="vault-ring ring-b"></div>
-            <div class="vault-core">
-              <img src="assets/favicon.svg" width="88" height="88" alt="" />
-              <span class="lock-badge">⌑</span>
-            </div>
-            <span class="data-pill pill-one">NOTES</span>
-            <span class="data-pill pill-two">FILES</span>
-            <span class="data-pill pill-three">TAGS</span>
-          </div>
-          <div class="privacy-copy">
-            <p class="kicker light">ข้อมูลของคุณ ก็ควรอยู่กับคุณ</p>
-            <h2>ไม่มีเซิร์ฟเวอร์กลาง<br />มาคั่นระหว่างคุณกับข้อมูล</h2>
-            <p class="privacy-lead">
-              Keep Hub ทำงานแบบ local-first ข้อมูลอยู่ในเครื่องก่อน และซิงก์ตรงไปยัง Google Drive
-              ของคุณ
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">เคยไหม…</p>
+            <h1 class="reveal d1">
+              ของสำคัญกระจายอยู่ห้าที่<br /><span class="grad">พอจะใช้ หาไม่เจอสักที่</span>
+            </h1>
+            <p class="lead reveal d2">
+              ลิงก์อยู่ในแชต LINE รูปจมอยู่ในแกลเลอรี โน้ตอยู่อีกแอป ไฟล์อยู่ในอีเมล
+              รหัสผ่านอยู่ในหัว —
+              <b>Keep Hub แอปจดโน้ตที่รวมทั้งหมดไว้ที่เดียว</b> แชร์เข้ามาแตะเดียว
+              ค้นภาษาไทยเจอแม้คำอยู่ในรูป และเก็บใน Google Drive ของคุณเอง
             </p>
-            <div class="privacy-points">
-              <div>
-                <span>01</span>
-                <p><b>ออฟไลน์ได้เต็มที่</b><br />เขียน แก้ และค้นหาได้แม้ไม่มีอินเทอร์เน็ต</p>
-              </div>
-              <div>
-                <span>02</span>
-                <p>
-                  <b>ขอสิทธิ์เท่าที่จำเป็น</b><br />เห็นเฉพาะไฟล์ที่ Keep Hub สร้าง
-                  ไม่เห็นไฟล์อื่นใน Drive
-                </p>
-              </div>
-              <div>
-                <span>03</span>
-                <p>
-                  <b>เอาข้อมูลออกได้เสมอ</b><br />Export เป็น Markdown + JSON
-                  พร้อมไฟล์แนบได้ทุกเมื่อ
-                </p>
-              </div>
+            <div class="cta-row reveal d3">
+              <a class="btn btn-primary btn-lg" href="https://keep-hub.pages.dev"
+                >เริ่มใช้ฟรี <span aria-hidden="true">→</span></a
+              >
+              <a class="btn btn-ghost btn-lg" href="#problems">ดูว่าแก้ปัญหาอะไรบ้าง</a>
             </div>
-            <a class="text-link light" href="https://keep-hub.pages.dev/privacy"
-              >อ่านนโยบายความเป็นส่วนตัว <span>→</span></a
-            >
+            <ul class="platforms reveal d3" aria-label="ใช้ได้บน">
+              <li>iPhone</li>
+              <li>Android</li>
+              <li>Mac</li>
+              <li>เว็บ</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual reveal d2">
+            <figure class="combo">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true">
+                  <i></i><i></i><i></i><span>keep-hub.pages.dev</span>
+                </div>
+                <img
+                  src="assets/shots/desktop-board-th.webp"
+                  width="1536"
+                  height="800"
+                  alt="Keep Hub บนคอมพิวเตอร์: บอร์ดงานของโปรเจกต์ ยังไม่ทำ กำลังทำ เสร็จ"
+                  fetchpriority="high"
+                />
+              </div>
+              <div class="handset">
+                <img
+                  src="assets/shots/phone-home-th.webp"
+                  width="600"
+                  height="1298"
+                  alt="Keep Hub บนมือถือ: สมุดครอบครัว ร้านออนไลน์ งาน และเที่ยว"
+                  fetchpriority="high"
+                />
+              </div>
+            </figure>
           </div>
         </div>
       </section>
 
-      <section class="section workflow-section" id="workflow">
-        <div class="section-heading compact reveal">
-          <p class="kicker">ง่ายตั้งแต่วินาทีแรก</p>
-          <h2>สามจังหวะ<br />จากรกเป็นเรียบ</h2>
+      <section class="strip" aria-label="จุดเด่น">
+        <div class="container strip-grid">
+          <div><b>4 แพลตฟอร์ม</b><span>ข้อมูลชุดเดียวกัน</span></div>
+          <div><b>0 เซิร์ฟเวอร์กลาง</b><span>เก็บใน Drive ของคุณ</span></div>
+          <div><b>&lt; 0.1 วินาที</b><span>ค้นจาก 10,000 โน้ต</span></div>
+          <div><b>ออฟไลน์ได้ 100%</b><span>เขียน แก้ ค้น ได้ตลอด</span></div>
         </div>
-        <ol class="steps">
-          <li class="reveal">
-            <span class="step-number">1</span>
-            <div class="step-icon">↘</div>
-            <h3>โยนเข้า Inbox</h3>
-            <p>จดหรือแชร์เข้ามาก่อน ไม่ต้องเสียเวลาตัดสินใจว่าจะเก็บตรงไหน</p>
-          </li>
-          <li class="reveal delay-1">
-            <span class="step-number">2</span>
-            <div class="step-icon">⌘</div>
-            <h3>จัดเมื่อพร้อม</h3>
-            <p>ติด tag หรือย้ายเข้าโปรเจกต์ทีหลัง โครงสร้างปรับตามวิธีคิดของคุณ</p>
-          </li>
-          <li class="reveal delay-2">
-            <span class="step-number">3</span>
-            <div class="step-icon">⌕</div>
-            <h3>เรียกใช้ทันที</h3>
-            <p>ค้นหาแบบเต็มข้อความ เปิดจากทุกอุปกรณ์ แล้วลงมือทำต่อได้เลย</p>
-          </li>
-        </ol>
       </section>
 
-      <section class="final-cta">
-        <div class="cta-noise" aria-hidden="true"></div>
-        <div class="cta-content reveal">
-          <img src="assets/favicon.svg" width="72" height="72" alt="" />
-          <p>พื้นที่สำหรับทุกอย่างที่สำคัญ</p>
-          <h2>เริ่มเก็บวันนี้<br /><span>ก่อนจะลืมอีกครั้ง</span></h2>
-          <a class="button button-light" href="https://keep-hub.pages.dev"
-            >เปิด Keep Hub บนเว็บ <span>↗</span></a
-          >
-          <small>ใช้ได้บน iOS · Android · Web · Chrome</small>
+      <!-- ───────── Real screens ───────── -->
+      <section class="section" id="screens">
+        <div class="container">
+          <div class="center narrow reveal">
+            <p class="kicker">หน้าจอจริงจากแอป</p>
+            <h2>เปิดมาก็ใช้เป็น<br />ไม่ต้องอ่านคู่มือ</h2>
+          </div>
+          <div class="shot-row">
+            <figure class="shot reveal">
+              <div class="handset">
+                <img
+                  src="assets/shots/phone-home-th.webp"
+                  width="600"
+                  height="1298"
+                  alt="หน้าแรกของแอป Keep Hub บนมือถือ: สมุดและโฟลเดอร์ทั้งหมด"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>ทุกสมุด ทุกโฟลเดอร์ ในหน้าเดียว</figcaption>
+            </figure>
+            <figure class="shot reveal d1">
+              <div class="handset">
+                <img
+                  src="assets/shots/phone-inbox-th.webp"
+                  width="600"
+                  height="1298"
+                  alt="Inbox ของ Keep Hub: ของที่แชร์เข้ามารอจัด"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>Inbox — โยนเข้ามาก่อน จัดทีหลัง</figcaption>
+            </figure>
+            <figure class="shot reveal">
+              <div class="handset">
+                <img
+                  src="assets/shots/phone-project-th.webp"
+                  width="600"
+                  height="1298"
+                  alt="รายการงานของโปรเจกต์ใน Keep Hub พร้อมติ๊กเสร็จ"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>งานของร้าน ติ๊กเสร็จทีละอย่าง</figcaption>
+            </figure>
+            <figure class="shot reveal d1">
+              <div class="handset">
+                <img
+                  src="assets/shots/phone-note-th.webp"
+                  width="600"
+                  height="1298"
+                  alt="โน้ตสมุดวัคซีนลูกใน Keep Hub ติดแท็กสุขภาพ"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption>โน้ตเปิดไว ติดแท็กหาง่าย</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ───────── Problem → solution ───────── -->
+      <section class="section" id="problems">
+        <div class="container">
+          <div class="center narrow reveal">
+            <p class="kicker">ปัญหาที่ทุกคนเจอ — และวิธีที่ Keep Hub แก้</p>
+            <h2>ถ้าคุณเคยพูดประโยคเหล่านี้<br />Keep Hub ทำมาเพื่อคุณ</h2>
+          </div>
+
+          <!-- 1. Capture -->
+          <article class="ps reveal">
+            <div class="ps-text">
+              <span class="num">01</span>
+              <blockquote class="pain">
+                “ส่งลิงก์เข้าแชตตัวเองใน LINE ไว้ดูทีหลัง… แล้วก็ไม่เคยหาเจออีกเลย”
+              </blockquote>
+              <p class="pain-why">
+                ของดี ๆ จาก TikTok, Facebook, YouTube หรือเว็บ ถูกเก็บไว้คนละที่ ไม่มีชื่อ ไม่มีหมวด
+                สุดท้ายจมหายไปในแชต
+              </p>
+              <h3 class="fix"><span>Keep Hub แก้</span> แชร์เข้ามาแตะเดียว จากทุกแอป</h3>
+              <ul class="checks">
+                <li>กดแชร์ → Keep Hub เลือกที่เก็บได้เลย ทั้งลิงก์ ข้อความ รูป วิดีโอ ไฟล์</li>
+                <li>
+                  ดึงชื่อ รูปปก แคปชันโพสต์ และเนื้อหาบทความมาให้เอง — ค้นได้แม้เว็บต้นทางลบไปแล้ว
+                </li>
+                <li>เตือนทันทีถ้าเคยบันทึกลิงก์นี้ไว้แล้ว</li>
+                <li>วิดเจ็ต, Siri และแตะหลังเครื่องเพื่อแคปเก็บ</li>
+              </ul>
+            </div>
+            <div class="ps-demo" aria-hidden="true">
+              <div class="d-share">
+                <div class="sources">
+                  <span class="src s-line">LINE</span><span class="src s-tt">TikTok</span
+                  ><span class="src s-fb">f</span><span class="src s-yt">▶</span
+                  ><span class="src s-ch">🌐</span>
+                </div>
+                <div class="flow">↓</div>
+                <div class="link-card">
+                  <div class="lc-thumb"></div>
+                  <div>
+                    <b>สูตรแกงเขียวหวานแบบร้านดัง</b><small>youtube.com · เก็บเนื้อหาแล้ว</small>
+                  </div>
+                </div>
+                <div class="dup">⚠ เคยบันทึกไว้แล้วใน “อาหาร” · 3 ก.ย.</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Search -->
+          <article class="ps flip reveal">
+            <div class="ps-text">
+              <span class="num">02</span>
+              <blockquote class="pain">“จำได้ว่าแคปไว้… แต่ต้องเลื่อนหาในรูป 5,000 รูป”</blockquote>
+              <p class="pain-why">
+                สลิป ใบเสร็จ สไลด์ หน้าจอแชต — ข้อมูลสำคัญอยู่ในรูป แต่แอปทั่วไปค้นได้แค่ชื่อ
+                และค้นภาษาไทยไม่ค่อยเจอเพราะไม่เว้นวรรค
+              </p>
+              <h3 class="fix"><span>Keep Hub แก้</span> ค้นทุกคำ แม้อยู่ในรูป</h3>
+              <ul class="checks">
+                <li>อ่านข้อความในรูปให้อัตโนมัติ (OCR) แล้วค้นได้</li>
+                <li>
+                  ค้นภาษาไทยแม่น ไม่ต้องเว้นวรรค ทั้งหัวข้อ เนื้อหา ลิงก์ และหน้าเว็บที่เก็บไว้
+                </li>
+                <li>ผลขึ้นในเสี้ยววินาที แม้มี 10,000 โน้ต · ⌘K บนคอม</li>
+              </ul>
+            </div>
+            <div class="ps-demo" aria-hidden="true">
+              <div class="d-search">
+                <div class="sbar"><span>⌕</span> ค่าเช่า<kbd>⌘K</kbd></div>
+                <div class="sres">
+                  <i class="t-img">IMG</i
+                  ><span>สลิป<mark>ค่าเช่า</mark>คอนโด ต.ค.<small>พบข้อความในภาพ</small></span>
+                </div>
+                <div class="sres">
+                  <i class="t-pdf">PDF</i
+                  ><span>สัญญา<mark>ค่าเช่า</mark> 12 เดือน<small>ส่วนตัว / เอกสาร</small></span>
+                </div>
+                <div class="sres">
+                  <i class="t-note">✎</i
+                  ><span>งบ<mark>ค่าเช่า</mark>ปีหน้า<small>การเงิน</small></span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Organize -->
+          <article class="ps reveal">
+            <div class="ps-text">
+              <span class="num">03</span>
+              <blockquote class="pain">
+                “แอปโน้ตกลายเป็นกองภูเขา ไม่มีโฟลเดอร์ ไม่รู้อะไรอยู่ตรงไหน”
+              </blockquote>
+              <p class="pain-why">
+                แอปโน้ตส่วนใหญ่เป็นแค่กระดาษแปะเรียงกัน ยิ่งเก็บมากยิ่งรก
+                ส่วนแอปที่จัดได้ก็ซับซ้อนจนไม่อยากเปิด
+              </p>
+              <h3 class="fix"><span>Keep Hub แก้</span> โยนก่อน จัดทีหลัง ลึกแค่ไหนก็ไม่หลง</h3>
+              <ul class="checks">
+                <li>
+                  ทุกอย่างเข้า Inbox ก่อน — ปัดขวาเพื่อย้าย ปัดซ้ายเพื่อเก็บ คัดเสร็จในไม่กี่วินาที
+                </li>
+                <li>สมุด → โปรเจกต์ → โฟลเดอร์ซ้อนได้ไม่จำกัด แท็กซ้อนชั้น (#งาน/ลูกค้า)</li>
+                <li>Smart Folder, ปักหมุด, ติดดาว และลิงก์ระหว่างโน้ต [[แบบนี้]]</li>
+              </ul>
+            </div>
+            <div class="ps-demo" aria-hidden="true">
+              <div class="d-tree">
+                <div class="swipe">
+                  <span class="sw-act">→ ย้ายไป “งาน / ลูกค้า A”</span
+                  ><span class="sw-row">ใบเสนอราคาเดือนนี้</span>
+                </div>
+                <div class="tr"><span class="dot blue"></span><b>งาน</b></div>
+                <div class="tr l1"><span class="dot orange"></span>ลูกค้า A<em>24</em></div>
+                <div class="tr l2"><span class="dot green"></span>ใบเสนอราคา<em>6</em></div>
+                <div class="tr l2"><span class="dot purple"></span>ประชุม<em>11</em></div>
+                <div class="tr"><span class="dot pink"></span><b>ส่วนตัว</b></div>
+                <div class="tags">
+                  <span>#ไอเดีย</span><span>#งาน/ลูกค้า</span><span>#อ่านทีหลัง</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Action -->
+          <article class="ps flip reveal">
+            <div class="ps-text">
+              <span class="num">04</span>
+              <blockquote class="pain">
+                “จดไว้แล้ว แต่ไม่เคยได้ทำ — งานอยู่แอปหนึ่ง โน้ตอยู่อีกแอป”
+              </blockquote>
+              <p class="pain-why">
+                ต้องสลับไปมาระหว่างแอปโน้ต แอปเตือนความจำ และบอร์ดงาน ข้อมูลกับงานแยกกันจนหลุด
+              </p>
+              <h3 class="fix"><span>Keep Hub แก้</span> โน้ตกลายเป็นงานได้ในที่เดียว</h3>
+              <ul class="checks">
+                <li>เช็กลิสต์ + หน้า To-do รวมงานจากทุกที่ เตือนความจำแบบทำซ้ำได้</li>
+                <li>บอร์ดงาน (ยังไม่ทำ · กำลังทำ · เสร็จ) และกระดานไอเดียในทุกโปรเจกต์</li>
+                <li>สายพัฒนาแอป: Bug tracker + Changelog ที่เขียนตัวเองจากงานที่เสร็จ</li>
+              </ul>
+            </div>
+            <div class="ps-demo" aria-hidden="true">
+              <div class="d-board">
+                <div class="col">
+                  <h4>ยังไม่ทำ</h4>
+                  <div class="kc">ถ่ายรูปสินค้า</div>
+                  <div class="kc">เขียนแคปชัน</div>
+                </div>
+                <div class="col">
+                  <h4>กำลังทำ</h4>
+                  <div class="kc doing">
+                    ทำหน้าร้าน<span class="bar"><i></i></span>
+                  </div>
+                </div>
+                <div class="col">
+                  <h4>เสร็จ</h4>
+                  <div class="kc done">✓ จองสตูดิโอ</div>
+                  <div class="kc done">✓ ส่งใบเสนอราคา</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Vault -->
+          <article class="ps reveal" id="vault">
+            <div class="ps-text">
+              <span class="num">05</span>
+              <blockquote class="pain">
+                “ลืมรหัสอีกแล้ว… ต้องจ่ายแอปจัดการรหัส แล้วยังมีแอป 2FA อีกตัว”
+              </blockquote>
+              <p class="pain-why">
+                รหัสผ่านใช้ซ้ำทุกเว็บเพราะจำไม่ไหว จดไว้ในโน้ตก็ไม่ปลอดภัย
+                จะใช้แอปเฉพาะก็ต้องจ่ายเพิ่มอีกหลายตัว
+              </p>
+              <h3 class="fix"><span>Keep Hub แก้</span> ตู้เซฟในตัว เข้ารหัสก่อนออกจากเครื่อง</h3>
+              <ul class="checks">
+                <li>รหัสผ่าน, รหัส 2FA (TOTP), API key และไฟล์กุญแจ อยู่ในตู้เซฟเดียว</li>
+                <li>เข้ารหัสปลายทาง (Argon2id + XChaCha20-Poly1305) — แม้แต่เราก็เปิดไม่ได้</li>
+                <li>ปลดล็อกด้วย Face ID / ลายนิ้วมือ กรอกรหัสอัตโนมัติบน iPhone และ Android</li>
+              </ul>
+            </div>
+            <div class="ps-demo" aria-hidden="true">
+              <div class="d-vault">
+                <div class="vrow">
+                  <i class="vic g">G</i>
+                  <div><b>Google</b><small>me@example.com</small></div>
+                  <span class="otp">482 913</span>
+                </div>
+                <div class="vrow">
+                  <i class="vic b">฿</i>
+                  <div><b>ธนาคาร</b><small>••••••••••</small></div>
+                  <span class="copy">คัดลอก</span>
+                </div>
+                <div class="vrow">
+                  <i class="vic k">⌘</i>
+                  <div><b>API key ร้านค้า</b><small>sk_live_••••</small></div>
+                  <span class="copy">คัดลอก</span>
+                </div>
+                <div class="vlock">🔒 ล็อกอัตโนมัติใน 5 นาที</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Files + devices -->
+          <article class="ps flip reveal">
+            <div class="ps-text">
+              <span class="num">06</span>
+              <blockquote class="pain">“ไฟล์อยู่ในคอม แต่ตอนต้องใช้มีแค่มือถือ”</blockquote>
+              <p class="pain-why">
+                ใช้ iPhone คู่กับคอม หรือ Android คู่กับ Mac — แต่ละแอปซิงก์ได้แค่บางระบบ ไฟล์ PDF /
+                Word เปิดบนมือถือก็ลำบาก
+              </p>
+              <h3 class="fix"><span>Keep Hub แก้</span> แอปเดียว ทุกอุปกรณ์ เปิดได้ทุกไฟล์</h3>
+              <ul class="checks">
+                <li>iPhone, Android, แอป Mac และเว็บ เห็นของชุดเดียวกันในไม่กี่วินาที</li>
+                <li>เปิดรูป วิดีโอ PDF Word Excel Markdown CSV EPUB ในแอป พร้อมรูปย่อทุกไฟล์</li>
+                <li>ลากไฟล์มาวาง วางจากคลิปบอร์ด วาดภาพ หรือพูดเป็นโน้ต</li>
+              </ul>
+            </div>
+            <div class="ps-demo" aria-hidden="true">
+              <div class="d-devices">
+                <div class="dv laptop"><span></span></div>
+                <div class="dv mobile"><span></span></div>
+                <div class="files">
+                  <span class="fk pdf">PDF</span><span class="fk doc">DOC</span
+                  ><span class="fk xls">XLS</span><span class="fk md">MD</span
+                  ><span class="fk vid">▶</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ───────── Who it's for (long-tail searches) ───────── -->
+      <section class="section pt0" id="who">
+        <div class="container">
+          <div class="center narrow reveal">
+            <p class="kicker">เหมาะกับใคร</p>
+            <h2>ใช้ง่ายพอสำหรับทุกคนในบ้าน<br />ครบพอสำหรับคนทำงาน</h2>
+          </div>
+          <div class="who">
+            <article class="persona reveal">
+              <span class="pe">👨‍👩‍👧</span>
+              <h3>พ่อแม่ และครอบครัว</h3>
+              <p class="pe-pain">“หมอถามว่าลูกฉีดวัคซีนอะไรไปแล้ว… สมุดอยู่บ้าน”</p>
+              <ul class="checks">
+                <li>ถ่ายรูปสมุดวัคซีน ใบนัดหมอ เอกสารโรงเรียน เก็บไว้ในสมุด “ลูก”</li>
+                <li>ค้นคำในรูปได้ พิมพ์ “วัคซีน” ก็เจอ</li>
+                <li>ตั้งเตือนวันนัดหมอ วันจ่ายค่าเทอม</li>
+                <li>เก็บรหัส Wi-Fi ประกัน และบัญชีต่าง ๆ ในตู้เซฟ</li>
+              </ul>
+            </article>
+            <article class="persona reveal d1">
+              <span class="pe">🛍</span>
+              <h3>แม่ค้า พ่อค้าออนไลน์</h3>
+              <p class="pe-pain">“สลิปลูกค้าปนกับรูปสินค้า หาสลิปเมื่อวานไม่เจอ”</p>
+              <ul class="checks">
+                <li>แชร์สลิปจาก LINE เข้าโฟลเดอร์ “สลิป” แตะเดียว ค้นยอดเงินในรูปได้</li>
+                <li>เก็บรูปสินค้า ลิงก์คู่แข่ง ไอเดียโพสต์ ไว้ตามร้าน</li>
+                <li>บอร์ดงาน: ถ่ายรูป → ลงโพสต์ → ส่งของ</li>
+                <li>รหัสร้านบน Shopee / Lazada / LINE OA อยู่ในตู้เซฟ</li>
+              </ul>
+            </article>
+            <article class="persona reveal">
+              <span class="pe">💼</span>
+              <h3>คนทำงาน ฟรีแลนซ์</h3>
+              <p class="pe-pain">“ไฟล์ลูกค้าอยู่ในอีเมล ไลน์ และไดรฟ์ คนละที่”</p>
+              <ul class="checks">
+                <li>สมุดต่อลูกค้า โปรเจกต์ต่องาน ไฟล์ PDF/Word เปิดได้ในแอป</li>
+                <li>To-do รวมทุกงาน บอร์ดงาน และ Bug tracker สำหรับสายพัฒนา</li>
+                <li>ใช้บนคอม (Mac / เว็บ) และมือถือ เห็นของเดียวกัน</li>
+              </ul>
+            </article>
+            <article class="persona reveal d1">
+              <span class="pe">🎓</span>
+              <h3>นักเรียน นักศึกษา</h3>
+              <p class="pe-pain">“ถ่ายสไลด์ไว้เป็นร้อยรูป ตอนอ่านสอบหาไม่เจอ”</p>
+              <ul class="checks">
+                <li>ถ่ายกระดาน/สไลด์ แล้วค้นคำในรูปได้</li>
+                <li>แยกสมุดตามวิชา เก็บลิงก์ YouTube ไว้อ่านทีหลัง</li>
+                <li>พูดเป็นโน้ต วาดรูป และเริ่มใช้ได้ฟรี</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ───────── Privacy: the trust problem ───────── -->
+      <section class="section dark" id="privacy">
+        <div class="container">
+          <div class="center narrow reveal">
+            <blockquote class="pain light">
+              “ถ้าแอปปิดตัว ขึ้นราคา หรือโดนแฮก — ข้อมูลทั้งชีวิตของฉันจะเป็นยังไง”
+            </blockquote>
+            <h2>Keep Hub ไม่มีเซิร์ฟเวอร์เก็บข้อมูลของคุณเลย</h2>
+            <p class="sub">
+              ข้อมูลอยู่ในเครื่องของคุณก่อน แล้วซิงก์ตรงไปยัง Google Drive <b>ของคุณ</b> ไม่มีโฆษณา
+              ไม่ขายข้อมูล ไม่ต้องสมัครบัญชีใหม่ — และพรุ่งนี้ถ้าอยากเลิกใช้ ทุกอย่างยังเป็นของคุณ
+            </p>
+          </div>
+          <div class="trio">
+            <div class="mini reveal">
+              <span class="mi">⚡</span>
+              <h3>ไม่รอเน็ต ไม่มีวงกลมหมุน</h3>
+              <p>
+                ปัญหา: เน็ตหลุดแล้วแอปใช้ไม่ได้ — Keep Hub บันทึกลงเครื่องทันที ใช้บนเครื่องบินก็ได้
+                กลับมาออนไลน์ค่อยซิงก์
+              </p>
+            </div>
+            <div class="mini reveal d1">
+              <span class="mi">👁</span>
+              <h3>เห็นเฉพาะไฟล์ของ Keep Hub</h3>
+              <p>
+                ปัญหา: กลัวแอปอ่านไฟล์อื่นใน Drive — เราขอสิทธิ์ต่ำสุดที่ Google มี
+                เห็นได้แค่ไฟล์ที่แอปสร้างเอง
+              </p>
+            </div>
+            <div class="mini reveal d2">
+              <span class="mi">↗</span>
+              <h3>ย้ายออกได้เสมอ ฟรี</h3>
+              <p>
+                ปัญหา: ติดแอปเพราะเอาข้อมูลออกไม่ได้ — Export เป็น Markdown + JSON
+                อ่านได้โดยไม่ต้องมีแอป ไม่เคยล็อกไว้หลังการจ่ายเงิน
+              </p>
+            </div>
+            <div class="mini reveal">
+              <span class="mi">⇄</span>
+              <h3>แก้สองเครื่องพร้อมกัน ไม่หาย</h3>
+              <p>
+                ปัญหา: ซิงก์ทับกันจนงานหาย — Keep Hub เก็บทุกเวอร์ชัน รวมให้อัตโนมัติ
+                ชนกันเมื่อไรให้คุณเลือก
+              </p>
+            </div>
+            <div class="mini reveal d1">
+              <span class="mi">🗑</span>
+              <h3>ลบผิด กู้คืนได้</h3>
+              <p>
+                ถังขยะเก็บไว้ 30 วัน ทั้งโน้ต โฟลเดอร์ หรือทั้งสมุด พร้อม Backup
+                ทั้งคลังเป็นไฟล์เดียว
+              </p>
+            </div>
+            <div class="mini reveal d2">
+              <span class="mi">ก</span>
+              <h3>ทำมาเพื่อคนไทย</h3>
+              <p>
+                หน้าจอไทย/อังกฤษ ค้นคำไทยแม่น วันที่และตัวเลขตามรูปแบบเครื่อง นำเข้าจาก LINE,
+                Facebook, TikTok ได้
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ───────── Pricing ───────── -->
+      <section class="section" id="pricing">
+        <div class="container">
+          <div class="center narrow reveal">
+            <p class="kicker">ราคา</p>
+            <h2>ถูกกว่าการจ่ายแอปแยก 3 ตัว</h2>
+            <p class="sub">
+              แอปโน้ต + แอปจัดการรหัสผ่าน + แอปบอร์ดงาน — รวมไว้ในราคาเดียว
+              ซื้อครั้งเดียวใช้ได้ทุกเครื่อง
+            </p>
+            <div class="toggle" role="group" aria-label="รอบการจ่าย">
+              <button
+                type="button"
+                aria-pressed="false"
+                data-period="monthly"
+                data-amount="฿59"
+                data-unit="/ เดือน"
+                data-note="ยกเลิกได้ทุกเมื่อ"
+                data-cta="เริ่ม Pro"
+              >
+                รายเดือน
+              </button>
+              <button
+                type="button"
+                aria-pressed="true"
+                data-period="yearly"
+                data-amount="฿490"
+                data-unit="/ ปี"
+                data-note="ตกเดือนละ ฿41 · ทดลองฟรี 7 วัน"
+                data-cta="ทดลองฟรี 7 วัน"
+              >
+                รายปี <em>−30%</em>
+              </button>
+            </div>
+          </div>
+
+          <div class="plans">
+            <div class="plan reveal">
+              <h3>ฟรี</h3>
+              <p class="plan-desc">ใช้บนเครื่องเดียว</p>
+              <div class="price"><b>฿0</b><span>ตลอดไป</span></div>
+              <a class="btn btn-ghost btn-block" href="https://keep-hub.pages.dev">เริ่มใช้ฟรี</a>
+              <ul class="feats">
+                <li>โน้ต ลิงก์ เช็กลิสต์ ไม่จำกัด</li>
+                <li>สมุด โปรเจกต์ โฟลเดอร์ แท็ก</li>
+                <li>ค้นภาษาไทย + ข้อความในรูป</li>
+                <li>ไฟล์แนบ 50 ไฟล์</li>
+                <li>บอร์ดงาน + กระดานไอเดีย</li>
+                <li>Export / Backup / Restore</li>
+              </ul>
+            </div>
+
+            <div class="plan plan-pro reveal d1">
+              <span class="badge">แนะนำ</span>
+              <h3>Pro</h3>
+              <p class="plan-desc">ทุกเครื่อง ทุกฟีเจอร์</p>
+              <div class="price"><b data-amount>฿490</b><span data-unit>/ ปี</span></div>
+              <p class="price-note" data-note>ตกเดือนละ ฿41 · ทดลองฟรี 7 วัน</p>
+              <a class="btn btn-primary btn-block" href="https://keep-hub.pages.dev" data-cta
+                >ทดลองฟรี 7 วัน</a
+              >
+              <ul class="feats">
+                <li><b>ทุกอย่างในแผนฟรี</b> และ</li>
+                <li>ซิงก์ทุกเครื่องผ่าน Google Drive</li>
+                <li>ไฟล์แนบไม่จำกัด</li>
+                <li>แชร์เข้าจากทุกเครื่อง</li>
+                <li>เตือนความจำ</li>
+                <li>Smart Folder</li>
+                <li>วิดเจ็ตหน้าจอโฮม</li>
+                <li>Bug tracker + Changelog</li>
+              </ul>
+            </div>
+
+            <div class="plan reveal d2">
+              <h3>ตลอดชีพ</h3>
+              <p class="plan-desc">จ่ายครั้งเดียว จบ</p>
+              <div class="price"><b>฿1,490</b><span>ครั้งเดียว</span></div>
+              <a class="btn btn-ghost btn-block" href="https://keep-hub.pages.dev"
+                >ซื้อครั้งเดียว</a
+              >
+              <ul class="feats">
+                <li>ทุกอย่างใน Pro</li>
+                <li>ไม่มีค่ารายเดือน / รายปี</li>
+                <li>ได้อัปเดตต่อเนื่อง</li>
+              </ul>
+            </div>
+          </div>
+          <p class="fine">
+            ราคาเป็นเงินบาท แผนรายเดือน/รายปีต่ออายุอัตโนมัติจนกว่าจะยกเลิก ตัดเงินภายใน 24
+            ชั่วโมงก่อนสิ้นรอบ ยกเลิกได้ทุกเมื่อในการตั้งค่าบัญชีของสโตร์ (iPhone: การตั้งค่า ›
+            Apple ID › การสมัครรับ) · เลิกต่ออายุแล้วข้อมูลยังอยู่ครบ
+          </p>
+        </div>
+      </section>
+
+      <!-- ───────── Compare ───────── -->
+      <section class="section pt0">
+        <div class="container narrow reveal">
+          <h2 class="center">ต่างจากแอปโน้ตทั่วไปยังไง</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col"><span class="sr-only">ความสามารถ</span></th>
+                  <th scope="col" class="us">Keep Hub</th>
+                  <th scope="col">แอปโน้ตทั่วไป</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">ข้อมูลอยู่ใน Drive ของคุณเอง</th>
+                  <td class="us">✓</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th scope="row">ใช้ออฟไลน์ได้เต็มที่</th>
+                  <td class="us">✓</td>
+                  <td>บางส่วน</td>
+                </tr>
+                <tr>
+                  <th scope="row">โฟลเดอร์ / แท็กซ้อนชั้น</th>
+                  <td class="us">✓</td>
+                  <td>บางแอป</td>
+                </tr>
+                <tr>
+                  <th scope="row">ค้นคำไทยในรูป</th>
+                  <td class="us">✓</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th scope="row">ตู้เซฟรหัสผ่าน + 2FA</th>
+                  <td class="us">✓</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th scope="row">บอร์ดงาน / Bug tracker</th>
+                  <td class="us">✓</td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <th scope="row">Export อ่านได้โดยไม่ต้องมีแอป</th>
+                  <td class="us">✓</td>
+                  <td>บางแอป</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ───────── FAQ ───────── -->
+      <section class="section faq" id="faq">
+        <div class="container narrow">
+          <div class="center reveal">
+            <p class="kicker">คำถามที่พบบ่อย</p>
+            <h2>สงสัยอะไร ถามได้</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Keep Hub ใช้ฟรีไหม</summary>
+              <p>
+                ใช้ฟรีได้ตลอดบนเครื่องเดียว จดโน้ต เก็บลิงก์ ค้นหา และแนบไฟล์ได้ 50 ไฟล์
+                ถ้าอยากใช้หลายเครื่องหรือแนบไฟล์ไม่จำกัด อัปเกรดเป็น Pro ได้ (มีทดลองฟรี 7 วัน)
+              </p>
+            </details>
+            <details>
+              <summary>ไม่เก่งเทคโนโลยี ใช้ได้ไหม</summary>
+              <p>
+                ได้ ลงชื่อด้วยบัญชี Google ปุ่มเดียว ไม่ต้องสมัครใหม่ หน้าจอเป็นภาษาไทย
+                อยากเก็บอะไรก็กด “แชร์” จากแอปที่ใช้อยู่ (LINE, รูปภาพ, Facebook) แล้วเลือก Keep Hub
+                — ไม่ต้องจัดหมวดตอนนั้น
+              </p>
+            </details>
+            <details>
+              <summary>ข้อมูลของฉันเก็บที่ไหน</summary>
+              <p>
+                ในเครื่องของคุณ และในโฟลเดอร์ “KeepHub” บน Google Drive ของคุณเอง
+                เราไม่มีเซิร์ฟเวอร์เก็บข้อมูล ใช้พื้นที่ Drive ที่คุณมีอยู่แล้ว
+              </p>
+            </details>
+            <details>
+              <summary>Keep Hub อ่านไฟล์อื่นใน Google Drive ได้ไหม</summary>
+              <p>
+                ไม่ได้ แอปขอสิทธิ์ระดับ <code>drive.file</code> ซึ่งเห็นเฉพาะไฟล์ที่ Keep Hub
+                สร้างขึ้นเอง
+              </p>
+            </details>
+            <details>
+              <summary>ถ้าเลิกจ่าย Pro ข้อมูลจะหายไหม</summary>
+              <p>
+                ไม่หาย ทุกอย่างอยู่ครบในเครื่องและใน Drive แค่การซิงก์ข้ามเครื่องจะหยุด ส่วน Export
+                และ Backup ใช้ได้ฟรีเสมอ
+              </p>
+            </details>
+            <details>
+              <summary>ใช้โดยไม่มีอินเทอร์เน็ตได้ไหม</summary>
+              <p>
+                ได้ทั้งหมด — เขียน แก้ ค้นหา และเปิดไฟล์ที่เคยเปิด พอกลับมาออนไลน์ระบบซิงก์ให้เอง
+              </p>
+            </details>
+            <details>
+              <summary>ถ้าแก้โน้ตเดียวกันสองเครื่องพร้อมกันล่ะ</summary>
+              <p>
+                ไม่มีอะไรหาย Keep Hub เก็บทุกเวอร์ชัน แสดงอันล่าสุด
+                และให้คุณเลือกเมื่อสองเวอร์ชันชนกัน
+              </p>
+            </details>
+            <details>
+              <summary>ตู้เซฟปลอดภัยแค่ไหน</summary>
+              <p>
+                ข้อมูลถูกเข้ารหัสในเครื่องด้วยรหัสหลักของคุณก่อนขึ้น Drive
+                ไม่มีใครเปิดได้ถ้าไม่มีรหัสหลักหรือรหัสกู้คืน รวมถึงเราด้วย — เก็บรหัสกู้คืนไว้ให้ดี
+              </p>
+            </details>
+            <details>
+              <summary>ซื้อบน iPhone แล้วใช้บน Android / เว็บได้ไหม</summary>
+              <p>ได้ สิทธิ์ Pro ผูกกับบัญชี Google ที่คุณลงชื่อเข้า ใช้ได้ทุกเครื่อง</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="final">
+        <div class="container center reveal">
+          <img src="assets/favicon.svg" width="64" height="64" alt="" />
+          <h2>เลิกหาของ เริ่มเก็บให้เจอ</h2>
+          <p>ฟรี ไม่ต้องใช้บัตร ลงชื่อด้วย Google แล้วเริ่มได้ใน 10 วินาที</p>
+          <a class="btn btn-light btn-lg" href="https://keep-hub.pages.dev">เริ่มใช้ฟรีบนเว็บ →</a>
+          <div class="stores">
+            <span class="store"><small>เร็ว ๆ นี้บน</small>App Store</span>
+            <span class="store"><small>เร็ว ๆ นี้บน</small>Google Play</span>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <a class="brand footer-brand" href="#top"
-        ><img src="assets/favicon.svg" width="32" height="32" alt="" /><span>Keep Hub</span></a
-      >
-      <p>เก็บทุกอย่าง ให้หาเจอ</p>
-      <div class="footer-links">
-        <a href="https://keep-hub.pages.dev/privacy">ความเป็นส่วนตัว</a>
-        <a href="https://github.com/leonlek/keep-hub">GitHub</a>
-        <span>© <span data-year>2026</span> Keep Hub</span>
+    <footer class="footer">
+      <div class="container footer-row">
+        <a class="brand" href="#top"
+          ><img src="assets/favicon.svg" width="28" height="28" alt="" /><span>Keep Hub</span></a
+        >
+        <nav class="footer-links" aria-label="ลิงก์ท้ายหน้า">
+          <a href="https://keep-hub.pages.dev/privacy">นโยบายความเป็นส่วนตัว</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+            >ข้อตกลงการใช้งาน</a
+          >
+          <a href="https://keep-hub.pages.dev">เว็บแอป</a>
+          <a href="en/" hreflang="en" lang="en">English</a>
+        </nav>
+        <small>© <span data-year>2026</span> Keep Hub</small>
       </div>
     </footer>
+
+    <div class="mobile-cta" data-mobile-cta>
+      <a class="btn btn-primary btn-block" href="https://keep-hub.pages.dev">เริ่มใช้ฟรี →</a>
+    </div>
 
     <script src="script.js" defer></script>
   </body>

@@ -1,42 +1,77 @@
-const menuButton = document.querySelector('.menu-button');
-const navigation = document.querySelector('.site-nav');
+// Keep Hub landing: mobile menu, header shadow, sticky mobile CTA, pricing toggle, reveal on scroll.
+
+const menuBtn = document.querySelector('.menu-btn');
+const nav = document.getElementById('nav');
 const header = document.querySelector('[data-header]');
+const mobileCta = document.querySelector('[data-mobile-cta]');
+const hero = document.querySelector('.hero');
+const pricing = document.getElementById('pricing');
 
-menuButton?.addEventListener('click', () => {
-  const open = menuButton.getAttribute('aria-expanded') === 'true';
-  menuButton.setAttribute('aria-expanded', String(!open));
-  navigation?.classList.toggle('open', !open);
+const setMenu = (open) => {
+  menuBtn?.setAttribute('aria-expanded', String(open));
+  nav?.classList.toggle('open', open);
+};
+menuBtn?.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+nav?.addEventListener('click', (e) => {
+  if (e.target.closest('a')) setMenu(false);
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') setMenu(false);
 });
 
-navigation?.addEventListener('click', (event) => {
-  if (event.target.closest('a')) {
-    menuButton?.setAttribute('aria-expanded', 'false');
-    navigation.classList.remove('open');
-  }
-});
+// Header border + sticky CTA: shown once the hero is passed, hidden over the pricing cards
+// (they carry their own buttons) and the final call to action.
+let pricingVisible = false;
+const onScroll = () => {
+  header?.classList.toggle('scrolled', window.scrollY > 8);
+  const pastHero = hero ? hero.getBoundingClientRect().bottom < 0 : true;
+  const nearEnd = window.innerHeight + window.scrollY > document.body.scrollHeight - 420;
+  mobileCta?.classList.toggle('show', pastHero && !pricingVisible && !nearEnd);
+};
+if (pricing && 'IntersectionObserver' in window) {
+  new IntersectionObserver(
+    ([entry]) => {
+      pricingVisible = entry.isIntersecting;
+      onScroll();
+    },
+    { rootMargin: '-20% 0px -20% 0px' },
+  ).observe(pricing);
+}
+onScroll();
+window.addEventListener('scroll', onScroll, { passive: true });
 
-const updateHeader = () => header?.classList.toggle('scrolled', window.scrollY > 24);
-updateHeader();
-window.addEventListener('scroll', updateHeader, { passive: true });
+// Pricing toggle: monthly ↔ yearly on the Pro card. Each button carries its own (translated)
+// texts in data-amount / data-unit / data-note / data-cta, so th and en share this script.
+const toggles = document.querySelectorAll('[data-period]');
+toggles.forEach((btn) =>
+  btn.addEventListener('click', () => {
+    toggles.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    for (const key of ['amount', 'unit', 'note', 'cta']) {
+      const el = document.querySelector(`.plan-pro [data-${key}]`);
+      if (el) el.textContent = btn.dataset[key];
+    }
+  }),
+);
 
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const revealItems = document.querySelectorAll('.reveal');
-
-if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-  revealItems.forEach((item) => item.classList.add('visible'));
+// Reveal on scroll.
+const items = document.querySelectorAll('.reveal');
+if (
+  window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+  !('IntersectionObserver' in window)
+) {
+  items.forEach((el) => el.classList.add('visible'));
 } else {
-  const observer = new IntersectionObserver(
-    (entries) => {
+  const io = new IntersectionObserver(
+    (entries) =>
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
+          io.unobserve(entry.target);
         }
-      });
-    },
-    { threshold: 0.12 },
+      }),
+    { threshold: 0.1, rootMargin: '0px 0px -40px 0px' },
   );
-  revealItems.forEach((item) => observer.observe(item));
+  items.forEach((el) => io.observe(el));
 }
 
 document.querySelector('[data-year]').textContent = new Date().getFullYear();
